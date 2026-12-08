@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <!-- Base & Codificação -->
+    <base href="/wne/">
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+
+    <!-- SEO Principal & Priorização nos Buscadores -->
+    <title>WebNas Enterprise — Nuvem Privada P2P Zero-Server</title>
+    <meta name="application-name" content="WebNas Enterprise">
+    <meta name="description" content="Servidor de ficheiros privado e encriptado (AES-256-GCM + 2FA) direto no navegador via WebRTC. Streaming de ficheiros >5GB, convites isolados para equipas e família, sem instalar nada.">
+    <meta name="keywords" content="WebNAS, WebNas Enterprise, P2P, WebRTC, Zero-Server, NAS, AES-256, Cloudflare Worker, Partilha de Ficheiros, Privacidade, Nuvem Privada, Transferência P2P">
+    <meta name="author" content="mlopes75">
+    <meta name="creator" content="mlopes75">
+    <meta name="publisher" content="WebNas Enterprise">
+
+    <!-- Diretivas Avançadas de Indexação (Googlebot / Bingbot) -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="rating" content="general">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- URL Canónica & Idioma (Evita conteúdo duplicado e foca em buscas em Português) -->
+    <link rel="canonical" href="https://seu-dominio.com">
+    <link rel="alternate" hreflang="pt" href="https://seu-dominio.com">
+    <link rel="alternate" hreflang="pt-PT" href="https://seu-dominio.com">
+    <link rel="alternate" hreflang="pt-BR" href="https://seu-dominio.com">
+    <link rel="alternate" hreflang="x-default" href="https://seu-dominio.com">
+
+    <!-- Cores do Sistema & Navegadores -->
+    <meta name="theme-color" content="#0D9488">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0D9488">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F172A">
+    <meta name="color-scheme" content="dark light">
+
+    <!-- Apple iOS / iPadOS / macOS Safari -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="WebNas">
+    <link rel="apple-touch-icon" href="icons/Icon-192.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="icons/Icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/Icon-192.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="icons/Icon-192.png">
+
+    <!-- Android / Chrome / PWA -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Windows / Microsoft Edge -->
+    <meta name="msapplication-TileColor" content="#0D9488">
+    <meta name="msapplication-TileImage" content="icons/Icon-192.png">
+    <meta name="msapplication-navbutton-color" content="#0D9488">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/Icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="icons/Icon-512.png">
+
+    <!-- OpenGraph (WhatsApp, Telegram, LinkedIn, Facebook, Discord) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_PT">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:url" content="https://seu-dominio.com">
+    <meta property="og:site_name" content="WebNas Enterprise">
+    <meta property="og:title" content="WebNas Enterprise — Nuvem Privada P2P Zero-Server">
+    <meta property="og:description" content="Transforma qualquer pasta do PC num servidor encriptado (AES-256 + 2FA) acessível pelo telemóvel via QR Code. Suporta >5GB em streaming e convites isolados.">
+    <meta property="og:image" content="https://seu-dominio.com">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WebNas Enterprise — Nuvem Privada P2P Zero-Server">
+    <meta name="twitter:description" content="Partilha direta de pastas P2P encriptada no navegador sem instalar apps nem usar nuvens de terceiros.">
+    <meta name="twitter:image" content="https://seu-dominio.com">
+
+    <!-- Dados Estruturados Schema.org (JSON-LD para Rich Snippets no Google) -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "WebNas Enterprise",
+            "alternateName": "WebNAS P2P",
+            "url": "https://seu-dominio.com",
+            "description": "Servidor de ficheiros privado e encriptado (AES-256-GCM + 2FA) direto no navegador via WebRTC. Streaming de ficheiros >5GB, convites isolados para equipas e família, sem instalar nada.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Windows, macOS, Linux, Android, iOS",
+            "browserRequirements": "Requires HTML5, WebRTC, File System Access API",
+            "inLanguage": ["pt-PT", "pt-BR"],
+            "author": {
+                "@type": "Person",
+                "name": "mlopes75"
+            },
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "EUR"
+            },
+            "featureList": [
+                "Encriptação ponta-a-ponta AES-256-GCM",
+                "Autenticação de dois fatores (2FA)",
+                "Transferência P2P Zero-Server via WebRTC",
+                "Streaming de ficheiros superiores a 5GB",
+                "Convites isolados por pasta para equipas e família"
+            ]
+        }
+    </script>
+</head>
+<body style="background-color: #090D16; margin: 0;">
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>>

@@ -1,0 +1,48 @@
+{
+    "name": "WebNas Enterprise — Nuvem Privada P2P Zero-Server",
+    "short_name": "WebNas",
+    "description": "Servidor de ficheiros privado e encriptado (AES-256-GCM + 2FA) direto no navegador via WebRTC. Streaming de ficheiros >5GB, convites isolados para equipas e família, sem instalar nada.",
+    "lang": "pt-PT",
+    "dir": "ltr",
+    "start_url": ".",
+    "scope": ".",
+    "display": "standalone",
+    "display_override": [
+        "window-controls-overlay",
+        "standalone",
+        "minimal-ui"
+    ],
+    "orientation": "any",
+    "background_color": "#090D16",
+    "theme_color": "#0D9488",
+    "prefer_related_applications": false,
+    "categories": [
+        "productivity",
+        "utilities",
+        "security"
+    ],
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
