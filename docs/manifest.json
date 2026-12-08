@@ -1,6 +1,6 @@
 {
-    "name": "WebNas Enterprise — Nuvem Privada P2P Zero-Server",
-    "short_name": "WebNas",
+    "name": "WebNAS P2P Enterprise — Nuvem Privada P2P Zero-Server",
+    "short_name": "WebNAS",
     "description": "Servidor de ficheiros privado e encriptado (AES-256-GCM + 2FA) direto no navegador via WebRTC. Streaming de ficheiros >5GB, convites isolados para equipas e família, sem instalar nada.",
     "lang": "pt-PT",
     "dir": "ltr",
