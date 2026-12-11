@@ -121,7 +121,10 @@
   "ad_here_title": "Advertise here",
   "ad_here_subtitle": "Reach users who value privacy and P2P file sharing.",
   "ad_here_dialog_body": "Want to promote your project or service in this space?\n\nGet in touch: your@email.com",
-  "btn_close": "Close"
+  "btn_close": "Close",
+  "ad_pricing": "15 EUR / week",
+  "ad_metrics": "100% P2P • Zero Cookies"
+
 
 
 }
