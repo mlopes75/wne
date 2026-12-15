@@ -102046,7 +102046,7 @@ if(s.x==null)l=a
 else{l=r.T("metric_ram_approx")
 j=s.x
 j.toString
-j=B.d.a7(j,0)
+j=j>=32?"32+":B.d.a7(j,0)
 l=A.eu(l,"{gb}",j)}m=A.kc(a,B.KI,a,a,l,k,m)
 k=r.T("metric_shared_folder")
 l=s.db&&s.ch==null?"\u2026":A.tA(s.ch)
